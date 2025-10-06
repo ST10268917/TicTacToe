@@ -1,21 +1,22 @@
 {
   "project_info": {
-    "project_number": "463119908455",
-    "project_id": "tic-tac-toe-5697a",
-    "storage_bucket": "tic-tac-toe-5697a.appspot.com"
+    "project_number": "409907363501",
+    "firebase_url": "https://tictactoe-8df2b-default-rtdb.firebaseio.com",
+    "project_id": "tictactoe-8df2b",
+    "storage_bucket": "tictactoe-8df2b.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:463119908455:android:8a08182c94b957953f5ec2",
+        "mobilesdk_app_id": "1:409907363501:android:c3333f0687cdee28481024",
         "android_client_info": {
-          "package_name": "com.example.xando"
+          "package_name": "com.aj.TicTacToe2"
         }
       },
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyD1Jmsyay4WLb-rIqBLFaoNC2lZ1AjzgMg"
+          "current_key": "AIzaSyBOjSNcnXLwH6qY9MOtiT5rICUQpRO3a1g"
         }
       ],
       "services": {

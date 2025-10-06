@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.xando"
+    namespace = "com.aj.TicTacToe2"  // ✅ Changed from com.example.xando
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.example.xando"
+        applicationId = "com.aj.TicTacToe2"  // ✅ Changed from com.example.xando
         minSdk = 32
         targetSdk = 34
         versionCode = 1
@@ -37,13 +37,21 @@ android {
 }
 
 dependencies {
+    // Firebase BOM (manages all Firebase versions)
+    implementation(platform(libs.firebase.bom))
 
+    // Firebase SDKs (no versions needed - BOM handles it)
+    implementation(libs.firebase.database)
+    implementation(libs.firebase.auth)
+
+    // AndroidX + Material
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
     implementation(libs.material)
     implementation(libs.androidx.activity)
     implementation(libs.androidx.constraintlayout)
-    implementation(libs.firebase.database)
+
+    // Tests
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
